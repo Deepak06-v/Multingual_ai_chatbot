@@ -1,0 +1,51 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+
+# Environment Variables
+.env
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+
+# Audio Files
+*.wav
+*.mp3
+
+# Temporary Files
+temp/
+tmp/
+
+# Python Testing
+.pytest_cache/
+
+# Build Files
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Misc
+*.sqlite3

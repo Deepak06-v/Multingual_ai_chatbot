@@ -1,0 +1,139 @@
+[
+  {
+    "id": "pm-kisan",
+    "name": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "description": "An initiative by the Government of India that provides up to Rs 6,000 per year in three equal installments to all landholding farmer families to support their financial needs.",
+    "eligibility": {
+      "education_level": ["Any"],
+      "income_limit": "No specific limit, but excluded for institutional landholders, income tax payers, and high government positions.",
+      "category": ["Farmers"],
+      "state": "All States"
+    },
+    "benefits": [
+      "Rs. 6000 per year transferred directly into the bank accounts of farmers in three installments of Rs. 2000 each."
+    ],
+    "documents_required": [
+      "Aadhar Card",
+      "Landholding Documents (Khatauni/Patta)",
+      "Bank Account Details",
+      "Mobile Number"
+    ],
+    "application_process": [
+      "Visit the official PM-Kisan portal (pmkisan.gov.in).",
+      "Click on 'New Farmer Registration'.",
+      "Enter Aadhaar number, state, and captcha, then fill in land and bank details.",
+      "Submit the application for verification by local authorities."
+    ]
+  },
+  {
+    "id": "pm-poshan-shakti",
+    "name": "Post Matric Scholarship Scheme for SC Students",
+    "description": "A centrally sponsored scheme providing financial assistance to Scheduled Caste students studying at post-matriculation or post-secondary stages to enable them to complete their education.",
+    "eligibility": {
+      "education_level": ["Post-Matric", "Class 11", "Class 12", "Graduation", "Post-Graduation"],
+      "income_limit": "Family income must not exceed Rs. 2.5 Lakh per annum.",
+      "category": ["Scheduled Caste (SC)"],
+      "state": "All States"
+    },
+    "benefits": [
+      "100% compulsory non-refundable fees (including tuition fee) reimbursed.",
+      "Academic allowance up to Rs. 13,500 per year depending on the course group."
+    ],
+    "documents_required": [
+      "Caste Certificate",
+      "Income Certificate",
+      "Aadhar Card",
+      "Mark sheet of previous qualifying examination",
+      "Fee receipt of current course"
+    ],
+    "application_process": [
+      "Register on the National Scholarship Portal (scholarships.gov.in) or state scholarship portal.",
+      "Fill in personal, academic, and bank details.",
+      "Upload required certificates (Caste, Income, Fee receipt).",
+      "Submit the application online and submit a hard copy to the school/college."
+    ]
+  },
+  {
+    "id": "pm-ujjwala-yojana",
+    "name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "description": "A scheme by the Ministry of Petroleum and Natural Gas to provide clean cooking fuel (LPG connections) to women from below-poverty-line (BPL) households, replacing unhealthy conventional cooking fuels.",
+    "eligibility": {
+      "education_level": ["Any"],
+      "income_limit": "Below Poverty Line (BPL)",
+      "category": ["Women", "BPL Households"],
+      "state": "All States"
+    },
+    "benefits": [
+      "Free LPG connection.",
+      "Financial assistance of Rs. 1,600 for connection charges, cylinder, regulator, and pipe."
+    ],
+    "documents_required": [
+      "BPL Ration Card",
+      "Aadhar Card of all family members",
+      "Bank Account details",
+      "Passport size photograph"
+    ],
+    "application_process": [
+      "Download the application form from pmuy.gov.in or collect it from nearest LPG distributor.",
+      "Fill in details and attach required documents.",
+      "Submit the form to the LPG distributor office.",
+      "Once approved, the LPG connection will be issued."
+    ]
+  },
+  {
+    "id": "pm-svanidhi",
+    "name": "PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)",
+    "description": "A special micro-credit scheme designed to provide affordable working capital loans to street vendors to resume their livelihoods affected by the COVID-19 pandemic.",
+    "eligibility": {
+      "education_level": ["Any"],
+      "income_limit": "No specific income limit, must be active street vendor prior to March 24, 2020.",
+      "category": ["Street Vendors", "Hawkers"],
+      "state": "All States"
+    },
+    "benefits": [
+      "Initial working capital loan of up to Rs. 10,000.",
+      "7% interest subsidy on timely repayment.",
+      "Cashback up to Rs. 1,200 per year on digital transactions.",
+      "Eligible for next cycle of loan up to Rs. 20,000 and Rs. 50,000 on timely repayment."
+    ],
+    "documents_required": [
+      "Vending Certificate / Identity Card issued by Urban Local Bodies (ULBs)",
+      "Aadhar Card",
+      "Voter Identity Card",
+      "Bank Account Details"
+    ],
+    "application_process": [
+      "Apply through the PM SVANidhi portal (pmsvanidhi.mohua.gov.in) or mobile app.",
+      "Approach a Banking Correspondent (BC) or Common Service Centre (CSC) for assistance.",
+      "Fill in application and upload identity documents.",
+      "Lending institution approves and disburses the loan."
+    ]
+  },
+  {
+    "id": "national-means-cum-merit-scholarship",
+    "name": "National Means-Cum-Merit Scholarship Scheme (NMMSS)",
+    "description": "A scholarship scheme to award scholarships to meritorious students of economically weaker sections to arrest their drop-out at class 8 and encourage them to continue study at secondary stage.",
+    "eligibility": {
+      "education_level": ["Class 9", "Class 10", "Class 11", "Class 12"],
+      "income_limit": "Family income not more than Rs. 3.5 Lakh per annum.",
+      "category": ["Students from Government/Aided Schools", "General", "OBC", "SC", "ST"],
+      "state": "All States"
+    },
+    "benefits": [
+      "Scholarship amount of Rs. 12,000 per annum (Rs. 1,000 per month) from Class 9 to Class 12."
+    ],
+    "documents_required": [
+      "Class 8 Mark sheet (minimum 55% marks required)",
+      "Income Certificate",
+      "Caste Certificate (if applicable)",
+      "Aadhar Card",
+      "Bank Passbook copy"
+    ],
+    "application_process": [
+      "Apply online on the National Scholarship Portal (NSP) at scholarships.gov.in.",
+      "Apply during Class 9 and submit academic credentials.",
+      "Appear and qualify for the state-level selection examination.",
+      "Renew the scholarship every year on NSP by uploading progress reports."
+    ]
+  }
+]
